@@ -1,6 +1,6 @@
 # FPGA MIDI Visualiser
 
-A real-time MIDI-to-LED visualizer built for the Xilinx Arty A7. It reads a standard 31,250 baud MIDI data stream and maps specific keyboard pitches to the board's LEDs.
+A real-time MIDI-to-LED visualizer built for the Diligent Nexys A7. It reads a standard 31,250 baud MIDI data stream and maps specific keyboard pitches to the board's LEDs.
 
 ## Hardware Requirements
 - **Target Board:** Arty A7 (100MHz System Clock)
